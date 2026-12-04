@@ -1248,9 +1248,9 @@ dependencies = [
 
 [[package]]
 name = "gmod"
-version = "17.0.1"
+version = "17.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ed098caa1eefe158d739e0996d39cac5e99861b39300467a6f3a71efe8b0b721"
+checksum = "8b276c7849ab5bf3864b2931404c9610d73a658cbd6a0c063c6aa09f269bf2e9"
 dependencies = [
  "cstr",
  "gmod-macros",
